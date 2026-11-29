@@ -4,8 +4,8 @@
 
 English | [中文](README.md)
 
-![License](https://img.shields.io/github/license/windy-0-0/dsh-cost-meter?style=flat-square)
-![Release](https://img.shields.io/github/v/release/windy-0-0/dsh-cost-meter?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-cost-meter?style=flat-square)
+![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/dsh-cost-meter?style=flat-square)
 ![persistent projection](https://img.shields.io/badge/persistent-projection-4CAF50?style=flat-square)
 
 ## Why

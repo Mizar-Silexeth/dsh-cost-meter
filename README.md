@@ -6,8 +6,8 @@
 
 [English](README_EN.md) | 中文
 
-![License](https://img.shields.io/github/license/windy-0-0/dsh-cost-meter?style=flat-square)
-![Release](https://img.shields.io/github/v/release/windy-0-0/dsh-cost-meter?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-cost-meter?style=flat-square)
+![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/dsh-cost-meter?style=flat-square)
 ![持久化投影](https://img.shields.io/badge/persistent-projection-4CAF50?style=flat-square)
 
 ## 为什么需要它
