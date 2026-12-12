@@ -49,8 +49,8 @@ DSH 界面本身不显示费用。很多人只能去 API 平台看**每个 key �
 | v4-pro | 0.15 / 0.30 | 4.5 / 9 | 13.5 / 27 |
 
 > ⚠️ **此处与本插件 `src/index.ts` 的定价表必须同步**——历史上两处都曾各自过期，
-> 导致金额**高估 1.4~1.9 倍**（见 `内部事故档案` 的 既往事故记录）。
-> 改价后请跑 `node ~/local-hardening/scripts/price-parity-check.mjs`（它同时比对
+> 导致金额**高估 1.4~1.9 倍**（本机 2026-10-01 的费用口径事故复盘，未随仓库发布）。
+> 改价后请跑本机的 price-parity-check 校验脚本（未随仓库发布；它同时比对
 > 两插件定价、旧价残留、官方定价页、以及节假日表是否过期）。
 >
 > ⚠️ **口径**：本插件显示的是「按官方价目表折算的**等效估算**」，**不是平台实际扣费**。
@@ -80,7 +80,7 @@ node scripts/selftest.mjs
 ```bash
 # 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
 dsh plugin --profile web add github:Mizar-Silexeth/dsh-cost-meter
-# 加入 profile bundles 后重启，或使用 plugin-injector 热装配（inject-plugin）
+# 再把包名加进该 profile 的 bundles，重启 DSH 生效
 ```
 
 ## Roadmap
