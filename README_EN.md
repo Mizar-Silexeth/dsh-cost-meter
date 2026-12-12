@@ -56,7 +56,8 @@ History is bucketed by occurrence time (including the 8/23 weekend-rule boundary
 ## Install
 
 ```bash
-npm install dsh-cost-meter
+# official install path (the npm name `dsh-cost-meter` belongs to an unrelated publisher)
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-cost-meter
 # then add the package to your profile bundles and restart DSH
 ```
 
