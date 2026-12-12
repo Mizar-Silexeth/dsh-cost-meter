@@ -78,7 +78,8 @@ node scripts/selftest.mjs
 ## 安装
 
 ```bash
-npm install dsh-cost-meter
+# 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-cost-meter
 # 加入 profile bundles 后重启，或使用 dsh-super-injector 热装配（dev_inject_plugin）
 ```
 
