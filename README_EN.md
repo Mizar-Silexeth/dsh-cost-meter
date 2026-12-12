@@ -57,7 +57,7 @@ History is bucketed by occurrence time (including the 8/23 weekend-rule boundary
 
 ```bash
 npm install dsh-cost-meter
-# add to your profile bundles and restart, or hot-load via dsh-super-injector (dev_inject_plugin)
+# add to your profile bundles and restart, or hot-load via plugin-injector (inject-plugin)
 ```
 
 ## Roadmap
